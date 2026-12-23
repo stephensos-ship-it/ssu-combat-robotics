@@ -31,7 +31,9 @@ browser exactly as it will look live.
 
 Things that need filling in or updating over time:
 
-- **`[STILL BEING VOTED ON]`** on `join.html` — replace with the dues amount once the club votes.
+- **The dues line** on `join.html` — says there are none (club decision, 2026-09-10). Change it if that changes.
+- **The Discord invite**, in all five pages. Discord invites can be deleted; click it every semester.
+  The one put in on 2026-12-22 replaced a dead one.
 - **`Room TBD`** on `join.html` — replace once a room is booked. (There is no venue
   placeholder on `index.html`; the showcase venue is simply not mentioned there yet, so add
   it to the season line if you want it public.)
